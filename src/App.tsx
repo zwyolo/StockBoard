@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { RefreshCw, Search, Settings2, TrendingDown, TrendingUp, X, ShieldAlert, CheckCircle2, ClipboardCheck } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { RefreshCw, Search, Settings2, TrendingDown, TrendingUp, X, ShieldAlert, ClipboardCheck } from "lucide-react";
 import {
   LineChart,
   Line,
